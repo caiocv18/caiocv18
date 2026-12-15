@@ -13,9 +13,9 @@
 ## Agora
 
 <!-- NOW:START -->
-- 🔨 **Construindo:** um repositório público com as skills, os hooks e a statusline do Claude Code que uso todo dia
-- 📚 **Próximos:** OCP Java 21 e Kafka (Confluent Fundamentals)
-- ✍️ **Escrevendo:** notas sobre como rodar agentes de código atrás de testes, gates e revisão humana
+- 🔨 **Construindo:** Vortex, um sistema de estoque em Spring Boot, Quarkus e Kotlin, com SLOs como código
+- 📚 **Próximos:** Claude Certified Architect (Foundations) e, depois, OCP Java 21
+- ✍️ **Escrevendo:** acabei de publicar [o N+1 que estava no meu TCC](https://medium.com/@caiocv18/o-n-1-que-estava-no-meu-tcc-d0dfff26e1b8)
 <!-- NOW:END -->
 
 <sub>Atualizado toda semana por um agente do Claude Code que abre um PR; eu reviso e faço o merge.</sub>
@@ -57,7 +57,6 @@ Também: WebFlux · Quarkus · JPA/Hibernate · Pub/Sub · ActiveMQ · MongoDB �
 ## Estudando
 
 - ☕ OCP Java SE 21 ([diário de estudos](https://github.com/caiocv18/road-to-java-ocp-17))
-- 📨 Kafka (Confluent Fundamentals)
 - 🏛️ Arquitetura de software, DDD e design orientado a eventos
 - ✅ AWS Certified Cloud Practitioner · 🎓 Bacharel em Ciência da Computação (UCB) · Pós em Full-Stack (PUCRS)
 

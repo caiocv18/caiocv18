@@ -15,7 +15,7 @@
 <!-- NOW:START -->
 - 🔨 **Construindo:** Vortex, um sistema de estoque em Spring Boot, Quarkus e Kotlin, com SLOs como código
 - 📚 **Próximos:** Claude Certified Architect (Foundations) e, depois, OCP Java 21
-- ✍️ **Escrevendo:** um artigo sobre o N+1 que fazia 4.011 consultas por relatório no meu TCC
+- ✍️ **Escrevendo:** acabei de publicar [o N+1 que estava no meu TCC](https://medium.com/@caiocv18/o-n-1-que-estava-no-meu-tcc-d0dfff26e1b8)
 <!-- NOW:END -->
 
 <sub>Atualizado toda semana por um agente do Claude Code que abre um PR; eu reviso e faço o merge.</sub>

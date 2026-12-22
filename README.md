@@ -15,7 +15,7 @@
 <!-- NOW:START -->
 - 🔨 **Building:** Vortex, an inventory system in Spring Boot, Quarkus and Kotlin, with SLOs as code
 - 📚 **Next up:** Claude Certified Architect (Foundations), then OCP Java 21
-- ✍️ **Writing:** just published [My agent read the rule, ignored it and said the task was small](https://medium.com/@caiocv18/my-agent-read-the-rule-ignored-it-and-said-the-task-was-small-c109fd01afaf)
+- ✍️ **Writing:** just published [I deleted my Orca project by accident, and no file was lost](https://medium.com/@caiocv18/i-deleted-my-orca-project-by-accident-and-no-file-was-lost-66277c7d7be6)
 <!-- NOW:END -->
 
 <sub>Refreshed weekly by a Claude Code agent that opens a PR; I review and merge it.</sub>

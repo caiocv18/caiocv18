@@ -15,7 +15,7 @@
 <!-- NOW:START -->
 - 🔨 **Building:** Vortex, an inventory system in Spring Boot, Quarkus and Kotlin, with SLOs as code
 - 📚 **Next up:** Claude Certified Architect (Foundations), then OCP Java 21
-- ✍️ **Writing:** just published [I deleted my Orca project by accident, and no file was lost](https://medium.com/@caiocv18/i-deleted-my-orca-project-by-accident-and-no-file-was-lost-66277c7d7be6)
+- ✍️ **Writing:** just published [The first hiring exam for Brazil's data protection agency covers AI agent security](https://medium.com/@caiocv18/the-first-hiring-exam-for-brazils-data-protection-agency-covers-ai-agent-security-016bcaaee52d)
 <!-- NOW:END -->
 
 <sub>Refreshed weekly by a Claude Code agent that opens a PR; I review and merge it.</sub>

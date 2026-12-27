@@ -1,7 +1,13 @@
 """Partes determinísticas do perfil. Só biblioteca padrão e o `gh`, que já vem no runner.
 
   python .github/scripts/perfil.py coletar   PRs e commits públicos dos últimos 14 dias, em JSON (stdout)
+  python .github/scripts/perfil.py artigos   os últimos artigos do feed, em JSON (stdout)
   python .github/scripts/perfil.py blocos    reescreve WRITING e OSS nos dois READMEs
+
+O Substack recusa o feed para as máquinas do GitHub (403, medido em 27/12/2026). Por isso, ao publicar, a lista sai do
+meu computador e chega pela variável ARTIGOS:
+
+  gh workflow run update-lists.yml --repo caiocv18/caiocv18 -f artigos="$(python .github/scripts/perfil.py artigos)"
 
 Fonte fora do ar não apaga nada: o bloco fica como estava e o passo avisa.
 """
@@ -10,6 +16,7 @@ import datetime as dt
 import email.utils
 import html
 import json
+import os
 import re
 import subprocess
 import sys
@@ -18,6 +25,7 @@ import xml.etree.ElementTree as ET
 
 LOGIN = "caiocv18"
 FEED = "https://caiocv18.substack.com/feed"
+LOJA = "https://caiocv18.substack.com/p/"
 QUANTOS = 3
 ACEITOS = f"is:pr is:merged is:public author:{LOGIN} -user:{LOGIN}"
 NOMES = {"FasterXML": "Jackson", "stablyai/orca": "Orca"}  # dono inteiro ou dono/repositório
@@ -64,6 +72,18 @@ def artigos():
     return {k: sorted(v, key=lambda a: a[2], reverse=True)[:QUANTOS] for k, v in por_lingua.items()}
 
 
+def recebidos(texto):
+    """A lista que veio de fora do GitHub: só link do próprio Substack, título de uma linha e data ISO."""
+    dados, por_lingua = json.loads(texto), {}
+    for lingua in ("en", "pt"):
+        por_lingua[lingua] = []
+        for a in dados[lingua][:QUANTOS]:
+            if not re.fullmatch(re.escape(LOJA) + r"[a-z0-9-]+", a["link"]) or re.search(r"[<>\n]", a["titulo"]) or len(a["titulo"]) > 200:
+                raise SystemExit(f"artigo recusado: {a}")
+            por_lingua[lingua].append((a["titulo"], a["link"], dt.datetime.fromisoformat(a["data"])))
+    return por_lingua
+
+
 def dia(d, lingua):
     d = d.astimezone(dt.timezone(dt.timedelta(hours=-3)))  # Brasília
     return f"{d:%b} {d.day}, {d.year}" if lingua == "en" else f"{d.day} {MESES[d.month - 1]} {d.year}"
@@ -95,7 +115,7 @@ def trocar(texto, nome, novo):
 
 def blocos():
     try:
-        textos = artigos()
+        textos = recebidos(os.environ["ARTIGOS"]) if os.environ.get("ARTIGOS") else artigos()
     except Exception as erro:  # noqa: BLE001 - rede, 403 ou XML quebrado: o README fica como está
         print(f"::warning::feed não lido ({erro}); a lista de artigos ficou como estava")
         textos = {}
@@ -119,6 +139,8 @@ if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) == 2 else ""
     if acao == "coletar":
         print(json.dumps(coletar(), ensure_ascii=False, indent=1))
+    elif acao == "artigos":
+        print(json.dumps({k: [{"titulo": t, "link": u, "data": d.isoformat()} for t, u, d in v] for k, v in artigos().items()}))
     elif acao == "blocos":
         blocos()
     else:

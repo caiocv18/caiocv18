@@ -2,9 +2,15 @@ name: Update writing and open source lists
 
 on:
   schedule:
-    # Segunda e quinta à tarde, em Brasília, depois do artigo do dia. O cron do GitHub atrasa horas.
+    # Segunda e quinta à tarde, em Brasília. Serve para a contagem de PRs: o Substack recusa o feed para o GitHub.
     - cron: "23 17 * * 1,4"
+  # Ao publicar, a lista de artigos vem do meu computador (ver .github/scripts/perfil.py).
   workflow_dispatch:
+    inputs:
+      artigos:
+        description: "Saída de `perfil.py artigos`. Vazio: tenta o feed."
+        required: false
+        default: ""
   # No PR só mostra o que mudaria: prova que o feed responde de dentro do GitHub.
   pull_request:
     paths:
@@ -29,6 +35,7 @@ jobs:
       - name: Rewrite the WRITING and OSS blocks
         env:
           GH_TOKEN: ${{ github.token }}
+          ARTIGOS: ${{ inputs.artigos }}
         run: |
           python3 .github/scripts/perfil.py blocos
           git --no-pager diff

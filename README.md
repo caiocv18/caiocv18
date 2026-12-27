@@ -15,7 +15,7 @@
 <!-- NOW:START -->
 - 🔨 **Building:** Vortex, an inventory system in Spring Boot, Quarkus and Kotlin, with SLOs as code
 - 📚 **Next up:** Claude Certified Architect (Foundations), then OCP Java 21
-- ✍️ **Writing:** just published [The first hiring exam for Brazil's data protection agency covers AI agent security](https://medium.com/@caiocv18/the-first-hiring-exam-for-brazils-data-protection-agency-covers-ai-agent-security-016bcaaee52d)
+- ✍️ **Writing:** just published [Who installed Sherex? Five ways to have no one in the loop](https://medium.com/@caiocv18/who-installed-sherex-five-ways-to-have-no-one-in-the-loop-791cfa407841)
 <!-- NOW:END -->
 
 <sub>Refreshed weekly by a Claude Code agent that opens a PR; I review and merge it.</sub>
@@ -43,7 +43,7 @@ flowchart LR
     A --> G{Gates<br/>tests · coverage}
     G -- fail --> A
     G -- pass --> R[Human review]
-    R --> C[Signed commit<br/>push by me]
+    R --> C[Signed commit<br/>push on my go]
 ```
 
 Claude Code · Codex CLI · Antigravity CLI · MCP · Ollama. Skills repo: *coming soon*.

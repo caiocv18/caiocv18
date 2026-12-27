@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/header.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/header-light.svg">
-  <img alt="Caio Vinícius — Senior Backend Engineer on the way to Software Architect" src="./profile/header.svg" width="100%">
+  <img alt="Root cause, by Caio Vinícius. Senior Backend Engineer on the way to Software Architect" src="./profile/header.svg" width="100%">
 </picture>
 
 <p align="right"><a href="./README.pt-BR.md">🇧🇷 Leia em português</a></p>
@@ -15,10 +15,19 @@
 <!-- NOW:START -->
 - 🔨 **Building:** Vortex, an inventory system in Spring Boot, Quarkus and Kotlin, with SLOs as code
 - 📚 **Next up:** Claude Certified Architect (Foundations), then OCP Java 21
-- ✍️ **Writing:** just published [Who installed Sherex? Five ways to have no one in the loop](https://medium.com/@caiocv18/who-installed-sherex-five-ways-to-have-no-one-in-the-loop-791cfa407841)
 <!-- NOW:END -->
 
 <sub>Refreshed weekly by a Claude Code agent that opens a PR; I review and merge it.</sub>
+
+## Writing
+
+**[Root cause](https://caiocv18.substack.com/s/root-cause)**, a new story every week. Something breaks, surprises me or makes me curious; I go after the why and write down what I found.
+
+<!-- WRITING:START -->
+- [Who installed Sherex? Five ways to have no one in the loop](https://caiocv18.substack.com/p/who-installed-sherex) <sub>Dec 27, 2026</sub>
+- [The first hiring exam for Brazil’s data protection agency covers AI agent security](https://caiocv18.substack.com/p/brazil-data-protection-exam-ai-agents) <sub>Dec 24, 2026</sub>
+- [I deleted my Orca project by accident, and no file was lost](https://caiocv18.substack.com/p/i-deleted-my-orca-project) <sub>Dec 22, 2026</sub>
+<!-- WRITING:END -->
 
 ## Selected work
 
@@ -26,11 +35,17 @@
 |---|---|---|
 | An event-pipeline step took 10+ min and exhausted the DB connection pool | Serialized the consumer, swapped O(N) list lookups for sets, batched the inserts | **10+ min → ~6 s** |
 | Large-range data export crashed with OOM | End-to-end streaming: O(1) reads, paged table, SXSSF Excel, low-level PDF (SXSSF alone was not enough) | **Constant memory**, OOM gone |
-| Inherited E2E suite with dozens of failing regressions | Removed swallowed waits and catches pattern by pattern, one small PR each, plus strict SQL seeds and cleanups | **0 failed · 0 flaky** in every run |
+| Inherited E2E suite with dozens of failing regressions | Removed swallowed waits and catches pattern by pattern, one small PR each, plus strict SQL seeds and cleanups | **0 failed · 0 flaky** in the full regression |
 | Legacy apps with little or no unit testing | Honest coverage (justified excludes only, dead code removed), then a coverage gate in the build | **100%** on all JaCoCo counters |
 | Repetitive manual steps in a Java EE → cloud migration | Google ADK agents on shared building blocks, with guardrails in 3 layers (command allowlist, timeout, output truncation) | Manual setup turned into **reviewable agent runs** |
 
 **Side projects:** [`agent-code-cli-java`](https://github.com/caiocv18/agent-code-cli-java) and [`agent-code-cli-rust`](https://github.com/caiocv18/agent-code-cli-rust), an agent runtime written from scratch (agent loop, tools, permission gating, context compaction) in Java 25 and Rust. The Rust build sits at 96.8% coverage and ships as a 5.5 MB binary.
+
+## Open source
+
+<!-- OSS:START -->
+**14 pull requests** merged into other people's projects: Jackson (6), Orca (3), anki-mc (2), pandoc (2) and ai-memory (1). [See them all](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Acaiocv18+-user%3Acaiocv18).
+<!-- OSS:END -->
 
 ## How I work with agents
 
@@ -64,6 +79,7 @@ Also: WebFlux · Quarkus · JPA/Hibernate · Pub/Sub · ActiveMQ · MongoDB · R
 
 <p align="center">
   <a href="mailto:caioviniciuscv18@gmail.com">Email</a> ·
+  <a href="https://caiocv18.substack.com">Substack</a> ·
   <a href="https://medium.com/@caiocv18">Medium</a>
   <br/>
   <sub>⛪ Catholic · ⚜️ Scout · 🐱×4 🐶×3 · 🎸 John Mayer · 🚛 Euro Truck Simulator 2 · 🍵 tea-powered</sub>

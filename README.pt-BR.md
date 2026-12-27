@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/header.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/header-light.svg">
-  <img alt="Caio Vinícius — Engenheiro Backend Sênior a caminho de Arquiteto de Software" src="./profile/header.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/header.pt-BR.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/header-light.pt-BR.svg">
+  <img alt="Causa raiz, de Caio Vinícius. Engenheiro Backend Sênior a caminho de Arquiteto de Software" src="./profile/header.pt-BR.svg" width="100%">
 </picture>
 
 <p align="right"><a href="./README.md">🇺🇸 Read in English</a></p>
@@ -15,10 +15,19 @@
 <!-- NOW:START -->
 - 🔨 **Construindo:** Vortex, um sistema de estoque em Spring Boot, Quarkus e Kotlin, com SLOs como código
 - 📚 **Próximos:** Claude Certified Architect (Foundations) e, depois, OCP Java 21
-- ✍️ **Escrevendo:** acabei de publicar [Quem instalou o Sherex? Cinco jeitos de não ter ninguém no meio](https://medium.com/@caiocv18/quem-instalou-o-sherex-cinco-jeitos-de-n%C3%A3o-ter-ningu%C3%A9m-no-meio-d3d5960811c0)
 <!-- NOW:END -->
 
 <sub>Atualizado toda semana por um agente do Claude Code que abre um PR; eu reviso e faço o merge.</sub>
+
+## Artigos
+
+**[Causa raiz](https://caiocv18.substack.com/s/causa-raiz)**, um tema novo por semana. Algo quebra, me surpreende ou me deixa curioso; eu vou atrás do porquê e conto o que encontrei.
+
+<!-- WRITING:START -->
+- [Quem instalou o Sherex? Cinco jeitos de não ter ninguém no meio](https://caiocv18.substack.com/p/quem-instalou-o-sherex) <sub>27 dez. 2026</sub>
+- [O primeiro concurso da agência de proteção de dados do Brasil cobra segurança de agentes de IA](https://caiocv18.substack.com/p/concurso-anpd-agentes-de-ia) <sub>24 dez. 2026</sub>
+- [Apaguei meu projeto do Orca sem querer, e nenhum arquivo sumiu](https://caiocv18.substack.com/p/apaguei-meu-projeto-do-orca) <sub>22 dez. 2026</sub>
+<!-- WRITING:END -->
 
 ## Trabalhos em destaque
 
@@ -26,11 +35,17 @@
 |---|---|---|
 | Uma etapa do pipeline de eventos levava mais de 10 min e esgotava o pool de conexões do banco | Consumidor serializado, buscas O(N) em lista trocadas por Set, inserts em batch | **10+ min → ~6 s** |
 | Exportação de intervalos grandes caía por OOM | Streaming de ponta a ponta: leitura O(1), tabela paginada, Excel SXSSF, PDF low-level (só o SXSSF não bastou) | **Memória constante**, OOM eliminado |
-| Suíte E2E herdada com dezenas de regressões falhando | Esperas e catches engolidos removidos padrão por padrão, um PR pequeno para cada, mais seeds e cleanups SQL estritos | **0 failed · 0 flaky** em todas as rodadas |
+| Suíte E2E herdada com dezenas de regressões falhando | Esperas e catches engolidos removidos padrão por padrão, um PR pequeno para cada, mais seeds e cleanups SQL estritos | **0 failed · 0 flaky** na regressão completa |
 | Aplicações legadas com pouco ou nenhum teste unitário | Cobertura honesta (só excludes justificados, código morto removido), depois um gate de cobertura no build | **100%** em todos os contadores do JaCoCo |
 | Passos manuais repetitivos numa migração de Java EE para a nuvem | Agentes Google ADK sobre blocos compartilhados, com guardrails em 3 camadas (allowlist de comandos, timeout, truncamento de saída) | Configuração manual virou **execução de agente revisável** |
 
 **Projetos pessoais:** [`agent-code-cli-java`](https://github.com/caiocv18/agent-code-cli-java) e [`agent-code-cli-rust`](https://github.com/caiocv18/agent-code-cli-rust), um runtime de agente escrito do zero (agent loop, tools, permission gating, compactação de contexto) em Java 25 e Rust. A versão em Rust tem 96,8% de cobertura e sai num binário de 5,5 MB.
+
+## Código aberto
+
+<!-- OSS:START -->
+**14 pull requests** aceitos em projetos de terceiros: Jackson (6), Orca (3), anki-mc (2), pandoc (2) e ai-memory (1). [Ver todos](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Acaiocv18+-user%3Acaiocv18).
+<!-- OSS:END -->
 
 ## Como trabalho com agentes
 
@@ -64,6 +79,7 @@ Também: WebFlux · Quarkus · JPA/Hibernate · Pub/Sub · ActiveMQ · MongoDB �
 
 <p align="center">
   <a href="mailto:caioviniciuscv18@gmail.com">E-mail</a> ·
+  <a href="https://caiocv18.substack.com">Substack</a> ·
   <a href="https://medium.com/@caiocv18">Medium</a>
   <br/>
   <sub>⛪ Católico · ⚜️ Escoteiro · 🐱×4 🐶×3 · 🎸 John Mayer · 🚛 Euro Truck Simulator 2 · 🍵 movido a chá</sub>

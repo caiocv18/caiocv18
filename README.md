@@ -13,7 +13,7 @@
 ## Now
 
 <!-- NOW:START -->
-- 🔨 **Building:** Vortex, an inventory system in Spring Boot, Quarkus and Kotlin, with SLOs as code
+- 🔨 **Building:** Vortex, an inventory system with an MCP server, SNS/SQS events and alerts sent to Turnward
 - 📚 **Next up:** Claude Certified Architect (Foundations), then OCP Java 21
 <!-- NOW:END -->
 

@@ -44,7 +44,7 @@
 ## Open source
 
 <!-- OSS:START -->
-**14 pull requests** merged into other people's projects: Jackson (6), Orca (3), anki-mc (2), pandoc (2) and ai-memory (1). [See them all](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Acaiocv18+-user%3Acaiocv18).
+**16 pull requests** merged into other people's projects: Jackson (6), Orca (5), anki-mc (2), pandoc (2) and ai-memory (1). [See them all](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Acaiocv18+-user%3Acaiocv18).
 <!-- OSS:END -->
 
 ## How I work with agents

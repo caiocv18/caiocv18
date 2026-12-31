@@ -44,7 +44,7 @@
 ## Código aberto
 
 <!-- OSS:START -->
-**14 pull requests** aceitos em projetos de terceiros: Jackson (6), Orca (3), anki-mc (2), pandoc (2) e ai-memory (1). [Ver todos](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Acaiocv18+-user%3Acaiocv18).
+**16 pull requests** aceitos em projetos de terceiros: Jackson (6), Orca (5), anki-mc (2), pandoc (2) e ai-memory (1). [Ver todos](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Acaiocv18+-user%3Acaiocv18).
 <!-- OSS:END -->
 
 ## Como trabalho com agentes

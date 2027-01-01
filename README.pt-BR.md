@@ -13,7 +13,7 @@
 ## Agora
 
 <!-- NOW:START -->
-- 🔨 **Construindo:** Vortex, um sistema de estoque em Spring Boot, Quarkus e Kotlin, com SLOs como código
+- 🔨 **Construindo:** Vortex, um sistema de estoque com servidor MCP, eventos SNS/SQS e alertas enviados ao Turnward
 - 📚 **Próximos:** Claude Certified Architect (Foundations) e, depois, OCP Java 21
 <!-- NOW:END -->
 
